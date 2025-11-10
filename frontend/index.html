@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>SecureApp — Login</title>
+    <link rel="stylesheet" href="./css/login.css" />
+</head>
+<body>
+<section class="login-container">
+    <div class="card">
+
+        <h1>SecureApp</h1>
+        <p class="subtitle">Acesso ao Sistema Seguro</p>
+
+        <!-- Formulário de login -->
+        <form id="loginForm">
+            <div class="field">
+                <span>Email</span>
+                <input id="email" type="email" required />
+            </div>
+
+            <div class="field">
+                <span>Senha</span>
+                <input id="password" type="password" required minlength="6" />
+            </div>
+
+            <button id="btnLogin" type="submit">Entrar</button>
+
+            <p id="msg" class="msg"></p>
+        </form>
+
+
+        <p class="footer">Sistema protegido contra ataques de força bruta e SQL Injection.</p>
+
+    </div>
+</section>
+
+<script src="./js/login.js"></script>
+</body>
+</html>

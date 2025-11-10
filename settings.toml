@@ -1,0 +1,27 @@
+domain = ":8089"
+
+[Database]
+DATABASE_URL = "postgres://postgres:root@localhost:5432/secure?sslmode=disable"
+
+[Security]
+COOKIE_ENCRYPTION_KEY = "qN6s8veqEPaMIbIWnaF5D5rh5DyREbPumKx4BiZTGOk="
+JWT_SECRET = "2vYspjkwDmYnueR9lmXptXXOzeZUrpkW5mZIW6QwDGk="
+
+[Path]
+FileServerRootPath = "./storage"
+LogoPath = "./storage"
+FavIconPath = "./storage"
+EmailImagesRootPath = "./storage"
+RedirectUrl = "http://localhost:8080"
+HTMLRootPath = "./storage"
+LogsRootPath = "./logs"
+
+[TLS]
+IsTLS = false
+Cert = ""
+Key  = ""
+
+[ServerDomainConfig]
+ServerDomain   = "localhost"
+UseCloudSql    = "false"
+EnableRedirect = false

@@ -1,0 +1,93 @@
+2025/11/09 16:23:55 {"action":"DB_GET_DOCUMENT","id":2,"time":"2025-11-09T16:23:55-03:00","user_id":0}
+2025/11/09 16:23:55 {"action":"HTTP_REQUEST","latency_ms":17,"method":"GET","path":"/documents/:id","status":200,"time":"2025-11-09T16:23:55-03:00","user_id":1}
+2025/11/09 21:21:01 {"action":"HTTP_REQUEST","latency_ms":3,"method":"OPTIONS","path":"","status":204,"time":"2025-11-09T21:21:01-03:00","user_id":0}
+2025/11/09 21:21:01 {"action":"DB_GET_USER_BY_EMAIL","email":"guilherme.naumann22@gmail.com","time":"2025-11-09T21:21:01-03:00","user_id":0}
+2025/11/09 21:21:01 {"action":"HTTP_REQUEST","latency_ms":19,"method":"POST","path":"/login","status":401,"time":"2025-11-09T21:21:01-03:00","user_id":0}
+2025/11/09 21:21:23 {"action":"DB_GET_USER_BY_EMAIL","email":"admin@admin.com","time":"2025-11-09T21:21:23-03:00","user_id":0}
+2025/11/09 21:21:23 {"action":"HTTP_REQUEST","latency_ms":9,"method":"POST","path":"/login","status":401,"time":"2025-11-09T21:21:23-03:00","user_id":0}
+2025/11/09 21:21:29 {"action":"DB_GET_USER_BY_EMAIL","email":"admin@admin.com","time":"2025-11-09T21:21:29-03:00","user_id":0}
+2025/11/09 21:21:29 {"action":"HTTP_REQUEST","latency_ms":4,"method":"POST","path":"/login","status":401,"time":"2025-11-09T21:21:29-03:00","user_id":0}
+2025/11/09 21:21:44 {"action":"DB_GET_USER_BY_EMAIL","email":"admin@admin.com","time":"2025-11-09T21:21:44-03:00","user_id":0}
+2025/11/09 21:21:44 {"action":"HTTP_REQUEST","latency_ms":5,"method":"POST","path":"/login","status":200,"time":"2025-11-09T21:21:44-03:00","user_id":0}
+2025/11/09 21:21:44 {"action":"HTTP_REQUEST","latency_ms":0,"method":"OPTIONS","path":"","status":204,"time":"2025-11-09T21:21:44-03:00","user_id":0}
+2025/11/09 21:21:53 {"action":"HTTP_REQUEST","latency_ms":0,"method":"OPTIONS","path":"","status":204,"time":"2025-11-09T21:21:53-03:00","user_id":0}
+2025/11/09 21:25:50 brute:init maxAttempts=5 blockTime=10m0s
+2025/11/09 21:25:57 {"action":"HTTP_REQUEST","client_ip":"::1","content_len":0,"latency_ms":0,"method":"OPTIONS","path":"","query_string":"","status":204,"time":"2025-11-09T21:25:57-03:00","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36","user_id":0}
+2025/11/09 21:25:57 endpoint=GET /documents event=start user_id=1
+2025/11/09 21:25:57 {"action":"DB_LIST_DOCUMENTS","time":"2025-11-09T21:25:57-03:00","user_id":1}
+2025/11/09 21:25:57 endpoint=GET /documents event=ok user_id=1 count=2
+2025/11/09 21:25:57 {"action":"HTTP_REQUEST","client_ip":"::1","content_len":0,"latency_ms":7,"method":"GET","path":"/documents","query_string":"","status":200,"time":"2025-11-09T21:25:57-03:00","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36","user_id":1}
+2025/11/09 21:32:09 {"action":"HTTP_REQUEST","client_ip":"::1","content_len":0,"latency_ms":0,"method":"OPTIONS","path":"","query_string":"","status":204,"time":"2025-11-09T21:32:09-03:00","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36","user_id":0}
+2025/11/09 21:32:09 endpoint=GET /documents event=start user_id=1
+2025/11/09 21:32:09 {"action":"DB_LIST_DOCUMENTS","time":"2025-11-09T21:32:09-03:00","user_id":1}
+2025/11/09 21:32:09 endpoint=GET /documents event=ok user_id=1 count=2
+2025/11/09 21:32:09 {"action":"HTTP_REQUEST","client_ip":"::1","content_len":0,"latency_ms":0,"method":"GET","path":"/documents","query_string":"","status":200,"time":"2025-11-09T21:32:09-03:00","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36","user_id":1}
+2025/11/09 21:32:18 {"action":"HTTP_REQUEST","client_ip":"::1","content_len":0,"latency_ms":0,"method":"OPTIONS","path":"","query_string":"","status":204,"time":"2025-11-09T21:32:18-03:00","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36","user_id":0}
+2025/11/09 21:32:18 endpoint=DELETE /documents/:id event=start user_id=1 doc_id=1
+2025/11/09 21:32:18 {"action":"DB_GET_DOCUMENT","id":1,"time":"2025-11-09T21:32:18-03:00","user_id":0}
+2025/11/09 21:32:18 {"action":"DB_DELETE_DOCUMENT","id":1,"time":"2025-11-09T21:32:18-03:00","user_id":1}
+2025/11/09 21:32:18 endpoint=DELETE /documents/:id event=deleted user_id=1 doc_id=1
+2025/11/09 21:32:18 {"action":"HTTP_REQUEST","client_ip":"::1","content_len":0,"latency_ms":16,"method":"DELETE","path":"/documents/:id","query_string":"","status":204,"time":"2025-11-09T21:32:18-03:00","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36","user_id":1}
+2025/11/09 21:32:18 {"action":"HTTP_REQUEST","client_ip":"::1","content_len":0,"latency_ms":0,"method":"OPTIONS","path":"","query_string":"","status":204,"time":"2025-11-09T21:32:18-03:00","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36","user_id":0}
+2025/11/09 21:32:18 endpoint=GET /documents event=start user_id=1
+2025/11/09 21:32:18 {"action":"DB_LIST_DOCUMENTS","time":"2025-11-09T21:32:18-03:00","user_id":1}
+2025/11/09 21:32:18 endpoint=GET /documents event=ok user_id=1 count=1
+2025/11/09 21:32:18 {"action":"HTTP_REQUEST","client_ip":"::1","content_len":0,"latency_ms":0,"method":"GET","path":"/documents","query_string":"","status":200,"time":"2025-11-09T21:32:18-03:00","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36","user_id":1}
+2025/11/09 21:32:23 {"action":"HTTP_REQUEST","client_ip":"::1","content_len":0,"latency_ms":0,"method":"OPTIONS","path":"","query_string":"","status":204,"time":"2025-11-09T21:32:23-03:00","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36","user_id":0}
+2025/11/09 21:32:23 endpoint=GET /download/:storage_name event=start user_id=1 storage=ffe635c1-cafd-4870-9843-70062b66b529.pdf
+2025/11/09 21:32:23 endpoint=GET /download/:storage_name event=ok user_id=1 storage=ffe635c1-cafd-4870-9843-70062b66b529.pdf
+2025/11/09 21:32:23 {"action":"HTTP_REQUEST","client_ip":"::1","content_len":0,"latency_ms":81,"method":"GET","path":"/download/:storage_name","query_string":"","status":200,"time":"2025-11-09T21:32:23-03:00","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36","user_id":1}
+2025/11/09 21:43:24 endpoint=POST /login event=start ip=::1
+2025/11/09 21:43:24 brute:allow key=bf:email:admin@admin.com result=allow (new)
+2025/11/09 21:43:24 brute:allow key=bf:ip:::1 result=allow (new)
+2025/11/09 21:43:24 {"action":"DB_GET_USER_BY_EMAIL","email":"admin@admin.com","time":"2025-11-09T21:43:24-03:00","user_id":0}
+2025/11/09 21:43:24 brute:reset key=bf:email:admin@admin.com event=no_entry
+2025/11/09 21:43:24 brute:reset key=bf:ip:::1 event=no_entry
+2025/11/09 21:43:24 endpoint=POST /login event=auth_success ip=::1 email=admin@admin.com
+2025/11/09 21:43:24 {"action":"HTTP_REQUEST","client_ip":"::1","content_len":47,"latency_ms":14,"method":"POST","path":"/login","query_string":"","status":200,"time":"2025-11-09T21:43:24-03:00","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36","user_id":0}
+2025/11/09 21:43:24 {"action":"HTTP_REQUEST","client_ip":"::1","content_len":0,"latency_ms":0,"method":"OPTIONS","path":"","query_string":"","status":204,"time":"2025-11-09T21:43:24-03:00","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36","user_id":0}
+2025/11/09 21:43:24 endpoint=GET /documents event=start user_id=1
+2025/11/09 21:43:24 {"action":"DB_LIST_DOCUMENTS","time":"2025-11-09T21:43:24-03:00","user_id":1}
+2025/11/09 21:43:24 endpoint=GET /documents event=ok user_id=1 count=1
+2025/11/09 21:43:24 {"action":"HTTP_REQUEST","client_ip":"::1","content_len":0,"latency_ms":0,"method":"GET","path":"/documents","query_string":"","status":200,"time":"2025-11-09T21:43:24-03:00","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36","user_id":1}
+2025/11/09 21:52:41 {"action":"HTTP_REQUEST","client_ip":"::1","content_len":0,"latency_ms":0,"method":"OPTIONS","path":"","query_string":"","status":204,"time":"2025-11-09T21:52:41-03:00","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36","user_id":0}
+2025/11/09 21:52:41 endpoint=GET /documents event=start user_id=1
+2025/11/09 21:52:41 {"action":"DB_LIST_DOCUMENTS","time":"2025-11-09T21:52:41-03:00","user_id":1}
+2025/11/09 21:52:41 endpoint=GET /documents event=ok user_id=1 count=1
+2025/11/09 21:52:41 {"action":"HTTP_REQUEST","client_ip":"::1","content_len":0,"latency_ms":0,"method":"GET","path":"/documents","query_string":"","status":200,"time":"2025-11-09T21:52:41-03:00","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36","user_id":1}
+2025/11/09 21:52:48 {"action":"HTTP_REQUEST","client_ip":"::1","content_len":0,"latency_ms":0,"method":"OPTIONS","path":"","query_string":"","status":204,"time":"2025-11-09T21:52:48-03:00","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36","user_id":0}
+2025/11/09 21:52:48 endpoint=GET /documents event=start user_id=1
+2025/11/09 21:52:48 {"action":"DB_LIST_DOCUMENTS","time":"2025-11-09T21:52:48-03:00","user_id":1}
+2025/11/09 21:52:48 endpoint=GET /documents event=ok user_id=1 count=1
+2025/11/09 21:52:48 {"action":"HTTP_REQUEST","client_ip":"::1","content_len":0,"latency_ms":1,"method":"GET","path":"/documents","query_string":"","status":200,"time":"2025-11-09T21:52:48-03:00","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36","user_id":1}
+2025/11/09 21:55:00 {"action":"HTTP_REQUEST","client_ip":"::1","content_len":0,"latency_ms":0,"method":"OPTIONS","path":"","query_string":"","status":204,"time":"2025-11-09T21:55:00-03:00","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36","user_id":0}
+2025/11/09 21:55:00 endpoint=GET /documents event=start user_id=1
+2025/11/09 21:55:00 {"action":"DB_LIST_DOCUMENTS","time":"2025-11-09T21:55:00-03:00","user_id":1}
+2025/11/09 21:55:00 endpoint=GET /documents event=ok user_id=1 count=1
+2025/11/09 21:55:00 {"action":"HTTP_REQUEST","client_ip":"::1","content_len":0,"latency_ms":0,"method":"GET","path":"/documents","query_string":"","status":200,"time":"2025-11-09T21:55:00-03:00","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36","user_id":1}
+2025/11/09 21:55:38 {"action":"HTTP_REQUEST","client_ip":"::1","content_len":0,"latency_ms":0,"method":"OPTIONS","path":"","query_string":"","status":204,"time":"2025-11-09T21:55:38-03:00","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36","user_id":0}
+2025/11/09 21:55:38 endpoint=POST /documents event=start user_id=1 title_len=5 file=true
+2025/11/09 21:55:38 {"action":"DB_CREATE_DOCUMENT","time":"2025-11-09T21:55:38-03:00","title":"teste","user_id":1}
+2025/11/09 21:55:38 endpoint=POST /documents event=created user_id=1 doc_id=3
+2025/11/09 21:55:38 {"action":"HTTP_REQUEST","client_ip":"::1","content_len":276953,"latency_ms":23,"method":"POST","path":"/documents","query_string":"","status":201,"time":"2025-11-09T21:55:38-03:00","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36","user_id":1}
+2025/11/09 21:55:38 endpoint=GET /documents event=start user_id=1
+2025/11/09 21:55:38 {"action":"DB_LIST_DOCUMENTS","time":"2025-11-09T21:55:38-03:00","user_id":1}
+2025/11/09 21:55:38 endpoint=GET /documents event=ok user_id=1 count=2
+2025/11/09 21:55:38 {"action":"HTTP_REQUEST","client_ip":"::1","content_len":0,"latency_ms":0,"method":"GET","path":"/documents","query_string":"","status":200,"time":"2025-11-09T21:55:38-03:00","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36","user_id":1}
+2025/11/09 21:55:40 {"action":"HTTP_REQUEST","client_ip":"::1","content_len":0,"latency_ms":0,"method":"OPTIONS","path":"","query_string":"","status":204,"time":"2025-11-09T21:55:40-03:00","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36","user_id":0}
+2025/11/09 21:55:40 endpoint=GET /download/:storage_name event=start user_id=1 storage=3c1ae472-a1f1-4620-a379-5e8808f321d7.pdf
+2025/11/09 21:55:40 endpoint=GET /download/:storage_name event=ok user_id=1 storage=3c1ae472-a1f1-4620-a379-5e8808f321d7.pdf
+2025/11/09 21:55:40 {"action":"HTTP_REQUEST","client_ip":"::1","content_len":0,"latency_ms":1,"method":"GET","path":"/download/:storage_name","query_string":"","status":200,"time":"2025-11-09T21:55:40-03:00","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36","user_id":1}
+2025/11/09 21:55:48 endpoint=POST /login event=start ip=::1
+2025/11/09 21:55:48 brute:allow key=bf:email:admin@admin.com result=allow (new)
+2025/11/09 21:55:48 brute:allow key=bf:ip:::1 result=allow (new)
+2025/11/09 21:55:48 {"action":"DB_GET_USER_BY_EMAIL","email":"admin@admin.com","time":"2025-11-09T21:55:48-03:00","user_id":0}
+2025/11/09 21:55:48 brute:reset key=bf:email:admin@admin.com event=no_entry
+2025/11/09 21:55:48 brute:reset key=bf:ip:::1 event=no_entry
+2025/11/09 21:55:48 endpoint=POST /login event=auth_success ip=::1 email=admin@admin.com
+2025/11/09 21:55:48 {"action":"HTTP_REQUEST","client_ip":"::1","content_len":47,"latency_ms":6,"method":"POST","path":"/login","query_string":"","status":200,"time":"2025-11-09T21:55:48-03:00","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36","user_id":0}
+2025/11/09 21:55:48 {"action":"HTTP_REQUEST","client_ip":"::1","content_len":0,"latency_ms":0,"method":"OPTIONS","path":"","query_string":"","status":204,"time":"2025-11-09T21:55:48-03:00","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36","user_id":0}
+2025/11/09 21:55:48 endpoint=GET /documents event=start user_id=1
+2025/11/09 21:55:48 {"action":"DB_LIST_DOCUMENTS","time":"2025-11-09T21:55:48-03:00","user_id":1}
+2025/11/09 21:55:48 endpoint=GET /documents event=ok user_id=1 count=2
+2025/11/09 21:55:48 {"action":"HTTP_REQUEST","client_ip":"::1","content_len":0,"latency_ms":0,"method":"GET","path":"/documents","query_string":"","status":200,"time":"2025-11-09T21:55:48-03:00","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36","user_id":1}

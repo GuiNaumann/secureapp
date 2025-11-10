@@ -1,0 +1,125 @@
+:root{
+    --bg:#f4f6fa;
+    --card:#fff;
+    --accent:#2b6df6;
+    --danger:#e53935;
+    --muted:#666;
+    --radius:8px;
+}
+
+*{box-sizing:border-box;margin:0;padding:0;font-family:Inter,Segoe UI,Arial;}
+
+body{
+    background:var(--bg);
+    color:#111;
+}
+
+/* CONTAINER GERAL */
+.container{
+    max-width:1000px;
+    margin:30px auto;
+    padding:20px;
+}
+
+/* CARD */
+.card{
+    background:var(--card);
+    padding:20px;
+    border-radius:var(--radius);
+    box-shadow:0 4px 16px rgba(0,0,0,.06);
+    margin-bottom:20px;
+}
+
+/* CABEÇALHO */
+.app-header{
+    background:#fff;
+    padding:16px 28px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    font-size:18px;
+    box-shadow:0 2px 14px rgba(0,0,0,.05);
+}
+
+/* CAMPOS */
+.field{
+    margin-bottom:14px;
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+}
+.field span{
+    font-size:14px;
+    color:#333;
+}
+input, textarea{
+    padding:10px;
+    border:1px solid #d9dce3;
+    border-radius:var(--radius);
+    font-size:14px;
+    background:#fafbff;
+}
+textarea{ resize:vertical; }
+
+/* BOTÕES */
+button{
+    border:none;
+    cursor:pointer;
+    border-radius:var(--radius);
+    font-size:14px;
+    transition:.2s;
+}
+.btn-primary{
+    background:var(--accent);
+    color:#fff;
+    padding:10px 14px;
+}
+.btn-primary:hover{ background:#1e51f5; }
+
+.btn-secondary{
+    background:#d5d7de;
+    padding:10px 14px;
+}
+.btn-secondary:hover{ background:#c1c3ca; }
+
+/* LISTA */
+.doc-item{
+    padding:14px;
+    background:#f9fafc;
+    border-radius:var(--radius);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:8px;
+}
+.doc-item:hover{ background:#eef1f6; }
+
+.doc-info strong{
+    font-size:15px;
+}
+
+/* MODAL */
+.modal{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.45);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.hidden{display:none;}
+
+.modal-content{
+    width:100%;
+    max-width:420px;
+}
+
+.actions-row{
+    display:flex;
+    justify-content:flex-end;
+    gap:10px;
+    margin-top:20px;
+}
+
+/* MENSAGENS */
+.msg{ color:var(--danger); margin-top:8px; }

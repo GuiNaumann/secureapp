@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>SecureApp — Documentos</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+
+<header class="app-header">
+    <h1>SecureApp — Documentos</h1>
+    <button id="btnLogout" class="btn-secondary">Sair</button>
+</header>
+
+<main class="container">
+
+    <!-- FORM DE CRIAÇÃO -->
+    <section class="card">
+        <h2>Novo Documento</h2>
+        <form id="createForm">
+            <div class="field">
+                <span>Título</span>
+                <input id="title" required maxlength="200"/>
+            </div>
+
+            <div class="field">
+                <span>Conteúdo</span>
+                <textarea id="body" rows="4" maxlength="2000"></textarea>
+            </div>
+
+            <div class="field">
+                <span>Arquivo (opcional)</span>
+                <input id="file" type="file"/>
+            </div>
+
+            <button class="btn-primary" type="submit">Criar Documento</button>
+            <p id="createMsg" class="msg"></p>
+        </form>
+    </section>
+
+    <!-- LISTA -->
+    <section class="card">
+        <h2>Meus Documentos</h2>
+        <div id="docsList">Carregando...</div>
+    </section>
+</main>
+
+<!-- MODAL DE EDIÇÃO -->
+<div id="editModal" class="modal hidden">
+    <div class="modal-content card">
+        <h3>Editar Documento</h3>
+
+        <form id="editForm">
+            <input type="hidden" id="editId"/>
+
+            <div class="field">
+                <span>Título</span>
+                <input id="editTitle" required maxlength="200"/>
+            </div>
+
+            <div class="field">
+                <span>Conteúdo</span>
+                <textarea id="editBody" rows="4" maxlength="2000"></textarea>
+            </div>
+
+            <div class="actions-row">
+                <button type="button" id="btnCancelEdit" class="btn-secondary">Cancelar</button>
+                <button type="submit" class="btn-primary">Salvar</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<script src="./js/documents.js"></script>
+</body>
+</html>
